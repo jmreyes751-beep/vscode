@@ -17,4 +17,8 @@ else:
     points += 1
     print("You have reached the next level.")
     
-print("Your current points:", points)    
+print("Your current points:", points)  
+
+
+if points <= 10:
+    print("you win!")

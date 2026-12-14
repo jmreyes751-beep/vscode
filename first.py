@@ -12,13 +12,25 @@ scores = 0
 points = 1
 
 if scores <= 10:
-    print("work harder.")
+    print("You need more points to reach the next level.")
 else:
     points += 1
-    print("okay, that's good.")
+    print("You have reached the next level.")
     
 print("Your current points:", points)  
 
 
 if points <= 10:
     print("you win!")
+
+
+
+#system("pause")
+
+
+
+
+
+
+
+#features

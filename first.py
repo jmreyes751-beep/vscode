@@ -16,3 +16,5 @@ if scores <= 10:
 else:
     points += 1
     print("You have reached the next level.")
+    
+print("Your current points:", points)    
